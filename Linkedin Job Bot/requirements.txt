@@ -1,0 +1,25 @@
+# LinkedIn Job Bot — Python Dependencies
+# Install with: pip install -r requirements.txt
+# After install, run: playwright install chromium
+
+# ── Browser Automation ────────────────────────────────────
+playwright==1.44.0
+
+# ── Environment Variables ─────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Data Storage ──────────────────────────────────────────
+pandas==2.2.2
+
+# ── HTTP (Telegram notifications) ─────────────────────────
+requests==2.32.2
+
+# ── Streamlit Dashboard (Bonus) ───────────────────────────
+streamlit==1.35.0
+
+# ── AI Email Personalisation (Bonus) ─────────────────────
+# Uncomment below if you want AI-generated email bodies
+# openai==1.30.0
+
+# ── Standard Library (no install needed) ──────────────────
+# smtplib, email, re, csv, logging, asyncio, pathlib — all built-in

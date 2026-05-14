@@ -1,0 +1,21 @@
+# Credentials — NEVER upload
+.env
+
+# Personal data
+jobs.csv
+sent_logs.csv
+resumes/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
